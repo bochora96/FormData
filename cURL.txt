@@ -1,0 +1,9 @@
+curl --location 'http://localhost:5040/api/weatherforecast' \
+--form 'mindo="some note"' \
+--form 'question.text="What is life?"' \
+--form 'question.files=@"/Users/bochora/Downloads/jemala.xlsx"' \
+--form 'question.files=@"/Users/bochora/Downloads/pdf   am 19_08_25 13=47.json"' \
+--form 'answer[0].text="42"' \
+--form 'answer[0].files=@"/Users/bochora/Downloads/P2P.postman_collection.json"' \
+--form 'answer[1].text="Another take"' \
+--form 'answer[1].files=@"/Users/bochora/Downloads/invoice.pdf"'
